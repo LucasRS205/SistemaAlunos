@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Alunos - Trabalho</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-graduation-cap logo-icon"></i>
+                <div class="logo-text">Sistema de Alunos</div>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Formulário de Cadastro -->
+        <div class="card">
+            <h2 class="card-title"><i class="fas fa-user-plus"></i> Cadastrar Novo Aluno</h2>
+            <form id="formAluno">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" class="form-control" placeholder="Nome completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="ra">RA</label>
+                        <input type="number" id="ra" class="form-control" placeholder="Número de RA" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="idade">Idade</label>
+                        <input type="number" id="idade" class="form-control" placeholder="Idade" required min="16" max="100">
+                    </div>
+                    <div class="form-group">
+                        <label for="sexo">Sexo</label>
+                        <select id="sexo" class="form-control" required>
+                            <option value="">Selecione o sexo</option>
+                            <option value="M">Masculino</option>
+                            <option value="F">Feminino</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="media">Média</label>
+                        <input type="number" step="0.1" id="media" class="form-control" placeholder="Média" required min="0" max="10">
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-steam" style="margin-top: 15px;">
+                    <i class="fas fa-save"></i> Cadastrar Aluno
+                </button>
+            </form>
+        </div>
+
+        <!-- Menu de Relatórios -->
+        <div class="card">
+            <h2 class="card-title"><i class="fas fa-chart-bar"></i> Relatórios e Estatísticas</h2>
+            <div class="button-grid">
+                <button class="btn" onclick="relatorioNomeCrescente()">
+                    <i class="fas fa-sort-alpha-down"></i> Alunos por Nome (Crescente)
+                </button>
+                <button class="btn" onclick="relatorioRADecrescente()">
+                    <i class="fas fa-sort-numeric-down-alt"></i> Alunos por RA (Decrescente)
+                </button>
+                <button class="btn" onclick="relatorioAprovadoporNome()">
+                    <i class="fas fa-graduation-cap"></i> Aprovados por Nome
+                </button>
+                <button class="btn" onclick="relatorioReprovados()">
+                    <i class="fas fa-times-circle"></i> Reprovados
+                </button>
+                <button class="btn" onclick="relatorioTodos()">
+                    <i class="fas fa-list"></i> Todos os Alunos
+                </button>
+            </div>
+
+            <h3 class="card-title"><i class="fas fa-filter"></i> Filtros</h3>
+            <div class="filter-row">
+                <div class="filter-item">
+                    <input type="text" id="buscarNome" class="form-control" placeholder="Buscar por nome..." oninput="filtrarPorNome()">
+                </div>
+                <div class="filter-item">
+                    <select id="filtrarSexo" class="form-control" onchange="filtrarPorSexo()">
+                        <option value="">Todos os sexos</option>
+                        <option value="M">Masculino</option>
+                        <option value="F">Feminino</option>
+                    </select>
+                </div>
+                <div class="filter-item">
+                    <select id="filtrarResultado" class="form-control" onchange="filtrarPorResultado()">
+                        <option value="">Todos os resultados</option>
+                        <option value="Aprovado">Aprovados</option>
+                        <option value="Reprovado">Reprovados</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+    
+        <!-- Tabela de Resultados -->
+        <div class="card">
+            <h2 class="card-title"><i class="fas fa-table"></i> Lista de Alunos</h2>
+            <div class="table-container">
+                <table id="tabelaAluno">
+                    <thead>
+                        <tr>
+                            <th onclick="ordenarPor('nome')">Nome <i class="fas fa-sort"></i></th>
+                            <th onclick="ordenarPor('ra')">RA <i class="fas fa-sort"></i></th>
+                            <th onclick="ordenarPor('idade')">Idade <i class="fas fa-sort"></i></th>
+                            <th onclick="ordenarPor('sexo')">Sexo <i class="fas fa-sort"></i></th>
+                            <th onclick="ordenarPor('media')">Média <i class="fas fa-sort"></i></th>
+                            <th onclick="ordenarPor('resultado')">Resultado <i class="fas fa-sort"></i></th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpoTabela">
+                       
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="ap.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+Atividade Prática 1º Bim - (Valor 10 - Peso 3,0)
+INSTRUÇÕES:
+1. Leia atentamente as instruções para realizar a atividade.
+2. Conteúdo Programático: busca sequencial, busca binária, ordenação com bubble-sort,
+selection-sort, merge-sort (recursividade).
+3. O trabalho prático poderá ser feito no máximo em DUPLA.
+4. Você precisa fazer uma Documentação (PDF) com os nomes da dupla e descrevendo sobre
+a estrutura de dados utilizada, suas vantagens e desvantagens. Faça alguns Print’s das telas
+da sua aplicação funcionando. A documentação deverá estar nas NORMAS ABNT. Trabalhos
+fora das NORMAS ABNT e sem os itens pedido nas instruções serão descontados na NOTA.
+5. O programa-fonte deverá ser feito em Javascript (código) e deverá ser compactado e enviado
+na tarefa do AVA junto com a Documentação (PDF).
+6. A data limite para a entrega e envio do arquivo Fonte e PDF: 21/09/2025 (23:59h).
+DEFINIÇÃO DE REQUISITOS / ESPECIFICAÇÕES / CONSIDERAÇÕES / RECOMENDAÇÔES:
+ESTRUTURA: Construa uma aplicação em Javascript para a manipulação de dados armazenados em
+uma estrutura de dados heterogênea dinâmica utilizando um Array de Objetos por exemplo. O
+software deve ser capaz de realizar um Cadastro de Alunos de uma Faculdade. Se preferir, poderá
+definir um limite máximo de alunos cadastrados.
+Você deve implementar os algoritmos sem usar Array.sort()
+DADOS: Os dados/campos a serem armazenados sobre os alunos são obrigatoriamente: NOME; RA;
+IDADE; SEXO; MÉDIA e RESULTADO (Aprovado/Reprovado). Observação para média de
+aprovados: >= 6,0
+TELA DE APRESENTAÇÃO DO PROGRAMA:
+Conter as opções abaixo:
+- Cadastrar Alunos.
+- Relatório de Alunos em ordem crescente por Nome.
+- Relatório de Alunos em ordem decrescente por RA.
+- Relatório de Alunos em ordem crescente por Nome, apenas dos Aprovados.
+Obs: Para os relatórios, todos os campos de cada aluno deverão ser apresentados na tela.
+RECOMENDAÇÕES: Inicie imediatamente os trabalhos. Não copie fontes da internet, a solução é particular e
+nada igual será encontrado. Faça por partes. Trabalhe um pouco todo dia, pensando, discutindo,
+documentando, implementando e testando. Se a divisão de tarefas for realizada é aconselhável que um
+implemente e o outro componente do grupo teste. O hiato entre a visualização da solução e sua confecção será
+fundamental para a aprendizagem da lógica e da linguagem. Não desistam devido aos erros que enfrentarão,
+eles deverão ser um propulsor para uma melhor aprendizagem.
+
+
+Henrique fazer a documentação, explicar, tirar Print’s
